@@ -57,13 +57,15 @@ healthcare-africa-analysis/
    call required after first run
 
 ## Tools and Libraries
+
 - Python 3.14
 - pandas 3.1.1
 - numpy 2.5.5
 - matplotlib 3.11.2
 - seaborn 0.13.2
 - requests 2.34.2
-- wbgapi 1.0.14
+- Jupyter Notebook
+- Visual Studio Code
 
 ## Data Source
 World Bank Open Data API
@@ -86,9 +88,9 @@ healthcare systems analytics in Africa and building
 toward operational intelligence for the oil and 
 gas sector.
 
-- Portfolio: chrisawoke.com/portfolio
-- LinkedIn: linkedin.com/in/chrisawoke
-- Website: chrisawoke.com
+- Portfolio: [chrisawoke.com/portfolio](chrisawoke.com/portfolio)
+- LinkedIn: [linkedin.com/in/chrisawoke](linkedin.com/in/chrisawoke)
+- Website: [chrisawoke.com](chrisawoke.com)
 
 ## Case Study
 
