@@ -1,0 +1,796 @@
+country,country_code,year,doctors_per_10k
+Algeria,DZA,2024,
+Algeria,DZA,2023,
+Algeria,DZA,2022,1.66
+Algeria,DZA,2021,
+Algeria,DZA,2020,
+Algeria,DZA,2019,0.973
+Algeria,DZA,2018,1.708
+Algeria,DZA,2017,
+Algeria,DZA,2016,1.819
+Algeria,DZA,2015,
+Algeria,DZA,2014,
+Algeria,DZA,2013,
+Algeria,DZA,2012,
+Algeria,DZA,2011,
+Algeria,DZA,2010,
+Angola,AGO,2024,
+Angola,AGO,2023,
+Angola,AGO,2022,0.244
+Angola,AGO,2021,
+Angola,AGO,2020,
+Angola,AGO,2019,
+Angola,AGO,2018,0.211
+Angola,AGO,2017,0.212
+Angola,AGO,2016,
+Angola,AGO,2015,
+Angola,AGO,2014,
+Angola,AGO,2013,
+Angola,AGO,2012,
+Angola,AGO,2011,
+Angola,AGO,2010,
+Benin,BEN,2024,
+Benin,BEN,2023,0.216
+Benin,BEN,2022,0.19
+Benin,BEN,2021,0.205
+Benin,BEN,2020,
+Benin,BEN,2019,0.06
+Benin,BEN,2018,0.073
+Benin,BEN,2017,
+Benin,BEN,2016,0.045
+Benin,BEN,2015,
+Benin,BEN,2014,
+Benin,BEN,2013,
+Benin,BEN,2012,
+Benin,BEN,2011,0.054
+Benin,BEN,2010,0.052
+Botswana,BWA,2024,
+Botswana,BWA,2023,0.379
+Botswana,BWA,2022,0.407
+Botswana,BWA,2021,0.422
+Botswana,BWA,2020,0.433
+Botswana,BWA,2019,0.395
+Botswana,BWA,2018,0.402
+Botswana,BWA,2017,
+Botswana,BWA,2016,0.371
+Botswana,BWA,2015,
+Botswana,BWA,2014,
+Botswana,BWA,2013,
+Botswana,BWA,2012,0.388
+Botswana,BWA,2011,0.395
+Botswana,BWA,2010,0.403
+Burkina Faso,BFA,2024,
+Burkina Faso,BFA,2023,
+Burkina Faso,BFA,2022,0.148
+Burkina Faso,BFA,2021,0.101
+Burkina Faso,BFA,2020,0.096
+Burkina Faso,BFA,2019,0.091
+Burkina Faso,BFA,2018,0.082
+Burkina Faso,BFA,2017,0.082
+Burkina Faso,BFA,2016,0.062
+Burkina Faso,BFA,2015,0.063
+Burkina Faso,BFA,2014,0.047
+Burkina Faso,BFA,2013,0.045
+Burkina Faso,BFA,2012,0.046
+Burkina Faso,BFA,2011,0.037
+Burkina Faso,BFA,2010,0.044
+Burundi,BDI,2024,
+Burundi,BDI,2023,
+Burundi,BDI,2022,0.078
+Burundi,BDI,2021,0.076
+Burundi,BDI,2020,0.069
+Burundi,BDI,2019,
+Burundi,BDI,2018,0.094
+Burundi,BDI,2017,0.094
+Burundi,BDI,2016,
+Burundi,BDI,2015,0.046
+Burundi,BDI,2014,0.056
+Burundi,BDI,2013,0.053
+Burundi,BDI,2012,0.049
+Burundi,BDI,2011,0.037
+Burundi,BDI,2010,0.045
+Cabo Verde,CPV,2024,
+Cabo Verde,CPV,2023,0.73
+Cabo Verde,CPV,2022,0.718
+Cabo Verde,CPV,2021,0.732
+Cabo Verde,CPV,2020,0.725
+Cabo Verde,CPV,2019,0.743
+Cabo Verde,CPV,2018,0.711
+Cabo Verde,CPV,2017,0.659
+Cabo Verde,CPV,2016,0.731
+Cabo Verde,CPV,2015,0.743
+Cabo Verde,CPV,2014,0.461
+Cabo Verde,CPV,2013,0.601
+Cabo Verde,CPV,2012,0.508
+Cabo Verde,CPV,2011,0.571
+Cabo Verde,CPV,2010,0.573
+Cameroon,CMR,2024,
+Cameroon,CMR,2023,
+Cameroon,CMR,2022,0.136
+Cameroon,CMR,2021,0.126
+Cameroon,CMR,2020,0.098
+Cameroon,CMR,2019,
+Cameroon,CMR,2018,0.131
+Cameroon,CMR,2017,
+Cameroon,CMR,2016,
+Cameroon,CMR,2015,
+Cameroon,CMR,2014,
+Cameroon,CMR,2013,
+Cameroon,CMR,2012,
+Cameroon,CMR,2011,0.091
+Cameroon,CMR,2010,0.087
+Central African Republic,CAF,2024,
+Central African Republic,CAF,2023,0.074
+Central African Republic,CAF,2022,0.029
+Central African Republic,CAF,2021,0.022
+Central African Republic,CAF,2020,
+Central African Republic,CAF,2019,
+Central African Republic,CAF,2018,0.069
+Central African Republic,CAF,2017,
+Central African Republic,CAF,2016,
+Central African Republic,CAF,2015,0.07
+Central African Republic,CAF,2014,
+Central African Republic,CAF,2013,
+Central African Republic,CAF,2012,
+Central African Republic,CAF,2011,
+Central African Republic,CAF,2010,
+Chad,TCD,2024,
+Chad,TCD,2023,0.085
+Chad,TCD,2022,0.082
+Chad,TCD,2021,0.056
+Chad,TCD,2020,0.058
+Chad,TCD,2019,0.052
+Chad,TCD,2018,0.05
+Chad,TCD,2017,0.042
+Chad,TCD,2016,0.036
+Chad,TCD,2015,0.048
+Chad,TCD,2014,0.043
+Chad,TCD,2013,0.042
+Chad,TCD,2012,0.04
+Chad,TCD,2011,
+Chad,TCD,2010,
+Comoros,COM,2024,
+Comoros,COM,2023,
+Comoros,COM,2022,0.424
+Comoros,COM,2021,
+Comoros,COM,2020,0.441
+Comoros,COM,2019,
+Comoros,COM,2018,0.285
+Comoros,COM,2017,
+Comoros,COM,2016,0.291
+Comoros,COM,2015,
+Comoros,COM,2014,
+Comoros,COM,2013,
+Comoros,COM,2012,0.181
+Comoros,COM,2011,
+Comoros,COM,2010,
+"Congo, Dem. Rep.",COD,2024,
+"Congo, Dem. Rep.",COD,2023,
+"Congo, Dem. Rep.",COD,2022,0.208
+"Congo, Dem. Rep.",COD,2021,0.171
+"Congo, Dem. Rep.",COD,2020,
+"Congo, Dem. Rep.",COD,2019,0.162
+"Congo, Dem. Rep.",COD,2018,
+"Congo, Dem. Rep.",COD,2017,
+"Congo, Dem. Rep.",COD,2016,
+"Congo, Dem. Rep.",COD,2015,
+"Congo, Dem. Rep.",COD,2014,
+"Congo, Dem. Rep.",COD,2013,0.085
+"Congo, Dem. Rep.",COD,2012,
+"Congo, Dem. Rep.",COD,2011,
+"Congo, Dem. Rep.",COD,2010,
+"Congo, Rep.",COG,2024,
+"Congo, Rep.",COG,2023,
+"Congo, Rep.",COG,2022,0.173
+"Congo, Rep.",COG,2021,
+"Congo, Rep.",COG,2020,
+"Congo, Rep.",COG,2019,
+"Congo, Rep.",COG,2018,0.099
+"Congo, Rep.",COG,2017,
+"Congo, Rep.",COG,2016,0.102
+"Congo, Rep.",COG,2015,
+"Congo, Rep.",COG,2014,
+"Congo, Rep.",COG,2013,
+"Congo, Rep.",COG,2012,
+"Congo, Rep.",COG,2011,0.114
+"Congo, Rep.",COG,2010,0.111
+Cote d'Ivoire,CIV,2024,
+Cote d'Ivoire,CIV,2023,0.166
+Cote d'Ivoire,CIV,2022,0.162
+Cote d'Ivoire,CIV,2021,0.167
+Cote d'Ivoire,CIV,2020,0.153
+Cote d'Ivoire,CIV,2019,0.149
+Cote d'Ivoire,CIV,2018,0.351
+Cote d'Ivoire,CIV,2017,
+Cote d'Ivoire,CIV,2016,
+Cote d'Ivoire,CIV,2015,
+Cote d'Ivoire,CIV,2014,0.214
+Cote d'Ivoire,CIV,2013,
+Cote d'Ivoire,CIV,2012,
+Cote d'Ivoire,CIV,2011,0.14
+Cote d'Ivoire,CIV,2010,
+Djibouti,DJI,2024,
+Djibouti,DJI,2023,
+Djibouti,DJI,2022,0.211
+Djibouti,DJI,2021,
+Djibouti,DJI,2020,
+Djibouti,DJI,2019,
+Djibouti,DJI,2018,
+Djibouti,DJI,2017,
+Djibouti,DJI,2016,
+Djibouti,DJI,2015,
+Djibouti,DJI,2014,0.201
+Djibouti,DJI,2013,
+Djibouti,DJI,2012,
+Djibouti,DJI,2011,
+Djibouti,DJI,2010,
+"Egypt, Arab Rep.",EGY,2024,
+"Egypt, Arab Rep.",EGY,2023,
+"Egypt, Arab Rep.",EGY,2022,
+"Egypt, Arab Rep.",EGY,2021,
+"Egypt, Arab Rep.",EGY,2020,0.671
+"Egypt, Arab Rep.",EGY,2019,0.697
+"Egypt, Arab Rep.",EGY,2018,0.716
+"Egypt, Arab Rep.",EGY,2017,0.743
+"Egypt, Arab Rep.",EGY,2016,0.763
+"Egypt, Arab Rep.",EGY,2015,0.763
+"Egypt, Arab Rep.",EGY,2014,0.73
+"Egypt, Arab Rep.",EGY,2013,
+"Egypt, Arab Rep.",EGY,2012,
+"Egypt, Arab Rep.",EGY,2011,
+"Egypt, Arab Rep.",EGY,2010,
+Equatorial Guinea,GNQ,2024,
+Equatorial Guinea,GNQ,2023,
+Equatorial Guinea,GNQ,2022,0.153
+Equatorial Guinea,GNQ,2021,
+Equatorial Guinea,GNQ,2020,
+Equatorial Guinea,GNQ,2019,
+Equatorial Guinea,GNQ,2018,
+Equatorial Guinea,GNQ,2017,0.325
+Equatorial Guinea,GNQ,2016,
+Equatorial Guinea,GNQ,2015,
+Equatorial Guinea,GNQ,2014,
+Equatorial Guinea,GNQ,2013,
+Equatorial Guinea,GNQ,2012,
+Equatorial Guinea,GNQ,2011,
+Equatorial Guinea,GNQ,2010,
+Eritrea,ERI,2024,
+Eritrea,ERI,2023,
+Eritrea,ERI,2022,0.088
+Eritrea,ERI,2021,0.085
+Eritrea,ERI,2020,0.088
+Eritrea,ERI,2019,0.077
+Eritrea,ERI,2018,0.088
+Eritrea,ERI,2017,0.071
+Eritrea,ERI,2016,0.072
+Eritrea,ERI,2015,0.068
+Eritrea,ERI,2014,0.066
+Eritrea,ERI,2013,0.056
+Eritrea,ERI,2012,0.05
+Eritrea,ERI,2011,0.045
+Eritrea,ERI,2010,0.044
+Eswatini,SWZ,2024,
+Eswatini,SWZ,2023,0.557
+Eswatini,SWZ,2022,0.561
+Eswatini,SWZ,2021,
+Eswatini,SWZ,2020,0.138
+Eswatini,SWZ,2019,
+Eswatini,SWZ,2018,0.238
+Eswatini,SWZ,2017,0.18
+Eswatini,SWZ,2016,0.093
+Eswatini,SWZ,2015,
+Eswatini,SWZ,2014,
+Eswatini,SWZ,2013,
+Eswatini,SWZ,2012,
+Eswatini,SWZ,2011,0.098
+Eswatini,SWZ,2010,
+Ethiopia,ETH,2024,
+Ethiopia,ETH,2023,0.143
+Ethiopia,ETH,2022,0.105
+Ethiopia,ETH,2021,0.1
+Ethiopia,ETH,2020,0.102
+Ethiopia,ETH,2019,0.089
+Ethiopia,ETH,2018,0.075
+Ethiopia,ETH,2017,
+Ethiopia,ETH,2016,
+Ethiopia,ETH,2015,
+Ethiopia,ETH,2014,
+Ethiopia,ETH,2013,
+Ethiopia,ETH,2012,
+Ethiopia,ETH,2011,
+Ethiopia,ETH,2010,
+Gabon,GAB,2024,
+Gabon,GAB,2023,
+Gabon,GAB,2022,0.521
+Gabon,GAB,2021,
+Gabon,GAB,2020,0.586
+Gabon,GAB,2019,0.603
+Gabon,GAB,2018,0.618
+Gabon,GAB,2017,0.653
+Gabon,GAB,2016,0.34
+Gabon,GAB,2015,
+Gabon,GAB,2014,
+Gabon,GAB,2013,
+Gabon,GAB,2012,
+Gabon,GAB,2011,
+Gabon,GAB,2010,
+"Gambia, The",GMB,2024,
+"Gambia, The",GMB,2023,0.09
+"Gambia, The",GMB,2022,0.104
+"Gambia, The",GMB,2021,0.104
+"Gambia, The",GMB,2020,0.078
+"Gambia, The",GMB,2019,0.077
+"Gambia, The",GMB,2018,0.124
+"Gambia, The",GMB,2017,0.099
+"Gambia, The",GMB,2016,
+"Gambia, The",GMB,2015,0.096
+"Gambia, The",GMB,2014,
+"Gambia, The",GMB,2013,
+"Gambia, The",GMB,2012,
+"Gambia, The",GMB,2011,
+"Gambia, The",GMB,2010,
+Ghana,GHA,2024,
+Ghana,GHA,2023,0.266
+Ghana,GHA,2022,0.143
+Ghana,GHA,2021,0.128
+Ghana,GHA,2020,0.166
+Ghana,GHA,2019,0.104
+Ghana,GHA,2018,0.144
+Ghana,GHA,2017,0.089
+Ghana,GHA,2016,0.123
+Ghana,GHA,2015,0.114
+Ghana,GHA,2014,0.108
+Ghana,GHA,2013,0.1
+Ghana,GHA,2012,0.093
+Ghana,GHA,2011,0.095
+Ghana,GHA,2010,0.091
+Guinea,GIN,2024,
+Guinea,GIN,2023,
+Guinea,GIN,2022,0.21
+Guinea,GIN,2021,
+Guinea,GIN,2020,
+Guinea,GIN,2019,
+Guinea,GIN,2018,0.219
+Guinea,GIN,2017,
+Guinea,GIN,2016,0.081
+Guinea,GIN,2015,0.083
+Guinea,GIN,2014,0.161
+Guinea,GIN,2013,
+Guinea,GIN,2012,
+Guinea,GIN,2011,
+Guinea,GIN,2010,
+Guinea-Bissau,GNB,2024,
+Guinea-Bissau,GNB,2023,
+Guinea-Bissau,GNB,2022,0.252
+Guinea-Bissau,GNB,2021,0.22
+Guinea-Bissau,GNB,2020,0.191
+Guinea-Bissau,GNB,2019,
+Guinea-Bissau,GNB,2018,0.301
+Guinea-Bissau,GNB,2017,
+Guinea-Bissau,GNB,2016,0.1
+Guinea-Bissau,GNB,2015,0.198
+Guinea-Bissau,GNB,2014,
+Guinea-Bissau,GNB,2013,
+Guinea-Bissau,GNB,2012,
+Guinea-Bissau,GNB,2011,0.062
+Guinea-Bissau,GNB,2010,
+Kenya,KEN,2024,
+Kenya,KEN,2023,0.289
+Kenya,KEN,2022,0.236
+Kenya,KEN,2021,0.098
+Kenya,KEN,2020,0.074
+Kenya,KEN,2019,
+Kenya,KEN,2018,0.16
+Kenya,KEN,2017,
+Kenya,KEN,2016,
+Kenya,KEN,2015,
+Kenya,KEN,2014,0.199
+Kenya,KEN,2013,0.193
+Kenya,KEN,2012,0.184
+Kenya,KEN,2011,0.177
+Kenya,KEN,2010,0.171
+Lesotho,LSO,2024,
+Lesotho,LSO,2023,
+Lesotho,LSO,2022,0.235
+Lesotho,LSO,2021,
+Lesotho,LSO,2020,
+Lesotho,LSO,2019,
+Lesotho,LSO,2018,0.457
+Lesotho,LSO,2017,
+Lesotho,LSO,2016,
+Lesotho,LSO,2015,
+Lesotho,LSO,2014,
+Lesotho,LSO,2013,
+Lesotho,LSO,2012,
+Lesotho,LSO,2011,
+Lesotho,LSO,2010,0.069
+Liberia,LBR,2024,
+Liberia,LBR,2023,
+Liberia,LBR,2022,0.178
+Liberia,LBR,2021,0.169
+Liberia,LBR,2020,0.151
+Liberia,LBR,2019,0.145
+Liberia,LBR,2018,0.14
+Liberia,LBR,2017,0.051
+Liberia,LBR,2016,0.049
+Liberia,LBR,2015,0.036
+Liberia,LBR,2014,
+Liberia,LBR,2013,
+Liberia,LBR,2012,
+Liberia,LBR,2011,
+Liberia,LBR,2010,0.022
+Libya,LBY,2024,
+Libya,LBY,2023,
+Libya,LBY,2022,
+Libya,LBY,2021,
+Libya,LBY,2020,
+Libya,LBY,2019,
+Libya,LBY,2018,
+Libya,LBY,2017,2.042
+Libya,LBY,2016,
+Libya,LBY,2015,1.861
+Libya,LBY,2014,2.037
+Libya,LBY,2013,
+Libya,LBY,2012,
+Libya,LBY,2011,
+Libya,LBY,2010,
+Madagascar,MDG,2024,
+Madagascar,MDG,2023,
+Madagascar,MDG,2022,0.172
+Madagascar,MDG,2021,
+Madagascar,MDG,2020,
+Madagascar,MDG,2019,
+Madagascar,MDG,2018,0.195
+Madagascar,MDG,2017,
+Madagascar,MDG,2016,
+Madagascar,MDG,2015,
+Madagascar,MDG,2014,0.173
+Madagascar,MDG,2013,0.146
+Madagascar,MDG,2012,0.136
+Madagascar,MDG,2011,0.137
+Madagascar,MDG,2010,0.186
+Malawi,MWI,2024,
+Malawi,MWI,2023,
+Malawi,MWI,2022,0.054
+Malawi,MWI,2021,
+Malawi,MWI,2020,0.049
+Malawi,MWI,2019,
+Malawi,MWI,2018,0.15
+Malawi,MWI,2017,
+Malawi,MWI,2016,0.031
+Malawi,MWI,2015,
+Malawi,MWI,2014,
+Malawi,MWI,2013,0.012
+Malawi,MWI,2012,
+Malawi,MWI,2011,
+Malawi,MWI,2010,
+Mali,MLI,2024,
+Mali,MLI,2023,0.188
+Mali,MLI,2022,0.191
+Mali,MLI,2021,
+Mali,MLI,2020,
+Mali,MLI,2019,
+Mali,MLI,2018,0.12
+Mali,MLI,2017,0.113
+Mali,MLI,2016,0.117
+Mali,MLI,2015,0.094
+Mali,MLI,2014,0.097
+Mali,MLI,2013,0.113
+Mali,MLI,2012,0.101
+Mali,MLI,2011,0.111
+Mali,MLI,2010,0.096
+Mauritania,MRT,2024,
+Mauritania,MRT,2023,
+Mauritania,MRT,2022,0.261
+Mauritania,MRT,2021,0.219
+Mauritania,MRT,2020,0.203
+Mauritania,MRT,2019,0.201
+Mauritania,MRT,2018,0.196
+Mauritania,MRT,2017,0.188
+Mauritania,MRT,2016,
+Mauritania,MRT,2015,0.175
+Mauritania,MRT,2014,0.162
+Mauritania,MRT,2013,
+Mauritania,MRT,2012,
+Mauritania,MRT,2011,
+Mauritania,MRT,2010,0.161
+Mauritius,MUS,2024,
+Mauritius,MUS,2023,
+Mauritius,MUS,2022,1.436
+Mauritius,MUS,2021,
+Mauritius,MUS,2020,2.689
+Mauritius,MUS,2019,2.558
+Mauritius,MUS,2018,1.858
+Mauritius,MUS,2017,2.268
+Mauritius,MUS,2016,2.144
+Mauritius,MUS,2015,1.973
+Mauritius,MUS,2014,1.88
+Mauritius,MUS,2013,1.585
+Mauritius,MUS,2012,1.336
+Mauritius,MUS,2011,1.407
+Mauritius,MUS,2010,1.169
+Morocco,MAR,2024,
+Morocco,MAR,2023,
+Morocco,MAR,2022,
+Morocco,MAR,2021,0.74
+Morocco,MAR,2020,
+Morocco,MAR,2019,
+Morocco,MAR,2018,
+Morocco,MAR,2017,0.734
+Morocco,MAR,2016,
+Morocco,MAR,2015,
+Morocco,MAR,2014,0.913
+Morocco,MAR,2013,0.631
+Morocco,MAR,2012,
+Morocco,MAR,2011,
+Morocco,MAR,2010,
+Mozambique,MOZ,2024,
+Mozambique,MOZ,2023,
+Mozambique,MOZ,2022,0.175
+Mozambique,MOZ,2021,0.082
+Mozambique,MOZ,2020,0.084
+Mozambique,MOZ,2019,0.086
+Mozambique,MOZ,2018,0.085
+Mozambique,MOZ,2017,0.077
+Mozambique,MOZ,2016,
+Mozambique,MOZ,2015,
+Mozambique,MOZ,2014,
+Mozambique,MOZ,2013,0.058
+Mozambique,MOZ,2012,0.056
+Mozambique,MOZ,2011,0.054
+Mozambique,MOZ,2010,0.05
+Namibia,NAM,2024,
+Namibia,NAM,2023,
+Namibia,NAM,2022,0.553
+Namibia,NAM,2021,0.42
+Namibia,NAM,2020,0.38
+Namibia,NAM,2019,0.368
+Namibia,NAM,2018,0.335
+Namibia,NAM,2017,0.567
+Namibia,NAM,2016,
+Namibia,NAM,2015,
+Namibia,NAM,2014,
+Namibia,NAM,2013,
+Namibia,NAM,2012,
+Namibia,NAM,2011,
+Namibia,NAM,2010,
+Niger,NER,2024,
+Niger,NER,2023,0.038
+Niger,NER,2022,0.028
+Niger,NER,2021,
+Niger,NER,2020,0.035
+Niger,NER,2019,0.039
+Niger,NER,2018,0.037
+Niger,NER,2017,0.022
+Niger,NER,2016,0.033
+Niger,NER,2015,0.032
+Niger,NER,2014,0.027
+Niger,NER,2013,0.051
+Niger,NER,2012,0.053
+Niger,NER,2011,
+Niger,NER,2010,
+Nigeria,NGA,2024,
+Nigeria,NGA,2023,0.38
+Nigeria,NGA,2022,0.386
+Nigeria,NGA,2021,0.386
+Nigeria,NGA,2020,
+Nigeria,NGA,2019,0.356
+Nigeria,NGA,2018,0.364
+Nigeria,NGA,2017,
+Nigeria,NGA,2016,0.428
+Nigeria,NGA,2015,
+Nigeria,NGA,2014,
+Nigeria,NGA,2013,0.363
+Nigeria,NGA,2012,
+Nigeria,NGA,2011,
+Nigeria,NGA,2010,
+Rwanda,RWA,2024,
+Rwanda,RWA,2023,
+Rwanda,RWA,2022,0.09
+Rwanda,RWA,2021,0.121
+Rwanda,RWA,2020,0.116
+Rwanda,RWA,2019,0.117
+Rwanda,RWA,2018,0.132
+Rwanda,RWA,2017,0.135
+Rwanda,RWA,2016,0.12
+Rwanda,RWA,2015,0.11
+Rwanda,RWA,2014,0.089
+Rwanda,RWA,2013,0.1
+Rwanda,RWA,2012,
+Rwanda,RWA,2011,0.0129
+Rwanda,RWA,2010,0.055
+Sao Tome and Principe,STP,2024,
+Sao Tome and Principe,STP,2023,
+Sao Tome and Principe,STP,2022,0.464
+Sao Tome and Principe,STP,2021,
+Sao Tome and Principe,STP,2020,
+Sao Tome and Principe,STP,2019,0.492
+Sao Tome and Principe,STP,2018,
+Sao Tome and Principe,STP,2017,
+Sao Tome and Principe,STP,2016,
+Sao Tome and Principe,STP,2015,0.315
+Sao Tome and Principe,STP,2014,
+Sao Tome and Principe,STP,2013,
+Sao Tome and Principe,STP,2012,
+Sao Tome and Principe,STP,2011,
+Sao Tome and Principe,STP,2010,
+Senegal,SEN,2024,
+Senegal,SEN,2023,0.109
+Senegal,SEN,2022,0.124
+Senegal,SEN,2021,0.099
+Senegal,SEN,2020,0.082
+Senegal,SEN,2019,0.088
+Senegal,SEN,2018,
+Senegal,SEN,2017,0.069
+Senegal,SEN,2016,0.077
+Senegal,SEN,2015,0.2074
+Senegal,SEN,2014,
+Senegal,SEN,2013,0.3179
+Senegal,SEN,2012,
+Senegal,SEN,2011,
+Senegal,SEN,2010,
+Sierra Leone,SLE,2024,
+Sierra Leone,SLE,2023,
+Sierra Leone,SLE,2022,0.134
+Sierra Leone,SLE,2021,
+Sierra Leone,SLE,2020,0.073
+Sierra Leone,SLE,2019,0.033
+Sierra Leone,SLE,2018,0.075
+Sierra Leone,SLE,2017,
+Sierra Leone,SLE,2016,
+Sierra Leone,SLE,2015,
+Sierra Leone,SLE,2014,
+Sierra Leone,SLE,2013,
+Sierra Leone,SLE,2012,
+Sierra Leone,SLE,2011,0.026
+Sierra Leone,SLE,2010,0.022
+"Somalia, Fed. Rep.",SOM,2024,
+"Somalia, Fed. Rep.",SOM,2023,
+"Somalia, Fed. Rep.",SOM,2022,
+"Somalia, Fed. Rep.",SOM,2021,
+"Somalia, Fed. Rep.",SOM,2020,
+"Somalia, Fed. Rep.",SOM,2019,
+"Somalia, Fed. Rep.",SOM,2018,
+"Somalia, Fed. Rep.",SOM,2017,
+"Somalia, Fed. Rep.",SOM,2016,
+"Somalia, Fed. Rep.",SOM,2015,
+"Somalia, Fed. Rep.",SOM,2014,0.048
+"Somalia, Fed. Rep.",SOM,2013,
+"Somalia, Fed. Rep.",SOM,2012,
+"Somalia, Fed. Rep.",SOM,2011,
+"Somalia, Fed. Rep.",SOM,2010,
+South Africa,ZAF,2024,
+South Africa,ZAF,2023,
+South Africa,ZAF,2022,0.794
+South Africa,ZAF,2021,0.781
+South Africa,ZAF,2020,
+South Africa,ZAF,2019,0.779
+South Africa,ZAF,2018,0.742
+South Africa,ZAF,2017,0.775
+South Africa,ZAF,2016,0.753
+South Africa,ZAF,2015,0.763
+South Africa,ZAF,2014,0.74
+South Africa,ZAF,2013,0.729
+South Africa,ZAF,2012,0.715
+South Africa,ZAF,2011,0.709
+South Africa,ZAF,2010,0.705
+South Sudan,SSD,2024,
+South Sudan,SSD,2023,
+South Sudan,SSD,2022,0.041
+South Sudan,SSD,2021,
+South Sudan,SSD,2020,0.043
+South Sudan,SSD,2019,0.033
+South Sudan,SSD,2018,0.041
+South Sudan,SSD,2017,
+South Sudan,SSD,2016,
+South Sudan,SSD,2015,
+South Sudan,SSD,2014,
+South Sudan,SSD,2013,
+South Sudan,SSD,2012,
+South Sudan,SSD,2011,
+South Sudan,SSD,2010,
+Sudan,SDN,2024,
+Sudan,SDN,2023,
+Sudan,SDN,2022,
+Sudan,SDN,2021,
+Sudan,SDN,2020,
+Sudan,SDN,2019,
+Sudan,SDN,2018,
+Sudan,SDN,2017,0.25
+Sudan,SDN,2016,
+Sudan,SDN,2015,0.396
+Sudan,SDN,2014,
+Sudan,SDN,2013,
+Sudan,SDN,2012,
+Sudan,SDN,2011,
+Sudan,SDN,2010,
+Tanzania,TZA,2024,
+Tanzania,TZA,2023,
+Tanzania,TZA,2022,0.134
+Tanzania,TZA,2021,
+Tanzania,TZA,2020,
+Tanzania,TZA,2019,
+Tanzania,TZA,2018,0.05
+Tanzania,TZA,2017,
+Tanzania,TZA,2016,
+Tanzania,TZA,2015,
+Tanzania,TZA,2014,0.06
+Tanzania,TZA,2013,
+Tanzania,TZA,2012,0.031
+Tanzania,TZA,2011,
+Tanzania,TZA,2010,
+Togo,TGO,2024,
+Togo,TGO,2023,
+Togo,TGO,2022,0.08
+Togo,TGO,2021,0.057
+Togo,TGO,2020,0.079
+Togo,TGO,2019,0.074
+Togo,TGO,2018,0.074
+Togo,TGO,2017,0.072
+Togo,TGO,2016,0.044
+Togo,TGO,2015,0.047
+Togo,TGO,2014,
+Togo,TGO,2013,
+Togo,TGO,2012,
+Togo,TGO,2011,
+Togo,TGO,2010,0.0506
+Tunisia,TUN,2024,
+Tunisia,TUN,2023,
+Tunisia,TUN,2022,
+Tunisia,TUN,2021,1.315
+Tunisia,TUN,2020,1.315
+Tunisia,TUN,2019,1.299
+Tunisia,TUN,2018,
+Tunisia,TUN,2017,1.278
+Tunisia,TUN,2016,1.258
+Tunisia,TUN,2015,1.285
+Tunisia,TUN,2014,1.253
+Tunisia,TUN,2013,
+Tunisia,TUN,2012,
+Tunisia,TUN,2011,
+Tunisia,TUN,2010,1.207
+Uganda,UGA,2024,
+Uganda,UGA,2023,
+Uganda,UGA,2022,0.191
+Uganda,UGA,2021,
+Uganda,UGA,2020,0.158
+Uganda,UGA,2019,
+Uganda,UGA,2018,
+Uganda,UGA,2017,0.172
+Uganda,UGA,2016,
+Uganda,UGA,2015,0.097
+Uganda,UGA,2014,
+Uganda,UGA,2013,
+Uganda,UGA,2012,0.098
+Uganda,UGA,2011,
+Uganda,UGA,2010,
+Zambia,ZMB,2024,
+Zambia,ZMB,2023,
+Zambia,ZMB,2022,0.324
+Zambia,ZMB,2021,0.295
+Zambia,ZMB,2020,0.253
+Zambia,ZMB,2019,0.237
+Zambia,ZMB,2018,0.224
+Zambia,ZMB,2017,
+Zambia,ZMB,2016,0.09
+Zambia,ZMB,2015,
+Zambia,ZMB,2014,
+Zambia,ZMB,2013,
+Zambia,ZMB,2012,
+Zambia,ZMB,2011,
+Zambia,ZMB,2010,0.06
+Zimbabwe,ZWE,2024,
+Zimbabwe,ZWE,2023,0.136
+Zimbabwe,ZWE,2022,0.127
+Zimbabwe,ZWE,2021,0.136
+Zimbabwe,ZWE,2020,0.128
+Zimbabwe,ZWE,2019,0.123
+Zimbabwe,ZWE,2018,0.201
+Zimbabwe,ZWE,2017,0.179
+Zimbabwe,ZWE,2016,0.172
+Zimbabwe,ZWE,2015,0.174
+Zimbabwe,ZWE,2014,0.119
+Zimbabwe,ZWE,2013,0.08
+Zimbabwe,ZWE,2012,0.077
+Zimbabwe,ZWE,2011,0.078
+Zimbabwe,ZWE,2010,0.121
